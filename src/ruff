@@ -1,0 +1,151 @@
+import {
+    AppBar,
+    Box,
+    Drawer,
+    IconButton,
+    Toolbar,
+    Typography
+} from '@mui/material';
+
+import FastfoodIcon from '@mui/icons-material/Fastfood';
+import MenuIcon from '@mui/icons-material/Menu';
+import { Link } from 'react-router-dom';
+import './Header.css';
+import { useState } from 'react';
+
+function Header() {
+
+    const [open, setOpen] = useState(false);
+
+    return (
+        <Box>
+            <AppBar component="nav" sx={{ bgcolor: 'black' }}>
+
+                <Toolbar>
+
+
+
+
+                    {/* Logo */}
+                    <Typography
+                        variant="h6"
+                        component="div"
+                        sx={{
+                            color: 'gold',
+                            fontWeight: 'bold'
+                        }}
+                    >
+                        <FastfoodIcon />
+                        Say After
+                    </Typography>
+
+
+                    {/* Desktop Menu */}
+                    <Box
+                        sx={{
+                            ml: 'auto',
+                            display: { xs: 'none', sm: 'block' }
+                        }}
+                    >
+                        <ul className="menu">
+
+                            <li>
+                                <Link to="/">HOME</Link>
+                            </li>
+
+                            <li>
+                                <Link to="/layout">MENU</Link>
+                            </li>
+
+                            <li>
+                                <Link to="/layout">ABOUT</Link>
+                            </li>
+
+                            <li>
+                                <Link to="/layout">CONTACT</Link>
+                            </li>
+
+                        </ul>
+                    </Box>
+
+                    {/* Menu Button - Mobile */}
+                    <IconButton
+                        color="inherit"
+                        edge="start"
+                        onClick={() => setOpen(true)}
+                        sx={{
+                            mr: 2,
+                            // display: { xs: 'block', sm: 'none' }
+                        }}
+
+                    >
+                        <MenuIcon />
+                    </IconButton>
+
+                </Toolbar>
+
+
+                {/* Mobile Drawer */}
+                <Drawer
+                    anchor="right"
+                    open={open}
+                    onClose={() => setOpen(false)}
+                >
+
+                    <Box
+                        sx={{
+                            width: 250,
+                            p: 2
+                        }}
+                    >
+
+                        <ul className="mobile-menu">
+
+                            <li>
+                                <Link
+                                    to="/"
+                                    onClick={() => setOpen(false)}
+                                >
+                                    HOME
+                                </Link>
+                            </li>
+
+                            <li>
+                                <Link
+                                    to="/layout"
+                                    onClick={() => setOpen(false)}
+                                >
+                                    MENU
+                                </Link>
+                            </li>
+
+                            <li>
+                                <Link
+                                    to="/layout"
+                                    onClick={() => setOpen(false)}
+                                >
+                                    ABOUT
+                                </Link>
+                            </li>
+
+                            <li>
+                                <Link
+                                    to="/layout"
+                                    onClick={() => setOpen(false)}
+                                >
+                                    CONTACT
+                                </Link>
+                            </li>
+
+                        </ul>
+
+                    </Box>
+
+                </Drawer>
+
+            </AppBar>
+        </Box>
+    );
+}
+
+export default Header;
