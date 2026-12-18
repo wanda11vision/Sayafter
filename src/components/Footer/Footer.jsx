@@ -108,7 +108,7 @@ function Footer() {
 
           <Box
             component="img"
-            src="/sayafterLogowhite.svg"
+            src={`sayafterLogowhite.svg`}
             alt="SayAfter"
             sx={{
               width: {

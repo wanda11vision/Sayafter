@@ -375,7 +375,7 @@ function Home() {
         },
     ];
 
-    // guide 
+    //storyteller guide 
 
     const [selectedCategory, setSelectedCategory] = useState('All');
     const [searchArticle, setSearchArticle] = useState('');
@@ -383,7 +383,7 @@ function Home() {
     const articles = [
         {
             id: 1,
-            image: '/guide1.jpeg',
+            image:`guide1.jpeg`,
             category: 'Memory Sharing',
             readTime: '1 Min Read',
             title: "Why Grandmothers' Voices are the Most Precious Family Heirloom",
@@ -392,7 +392,7 @@ function Home() {
         },
         {
             id: 2,
-            image: '/guide2.jpeg',
+            image: `guide2.jpeg`,
             category: 'Storytelling Tips',
             readTime: '1 Min Read',
             title: 'How to Interview Your Parents Without Making It Weird',
@@ -401,7 +401,7 @@ function Home() {
         },
         {
             id: 3,
-            image: '/guide3.jpeg',
+            image: `guide3.jpeg`,
             category: 'Family Traditions',
             readTime: '1 Min Read',
             title: 'SayAfter at the Dinner Table: A New Holiday Tradition',
@@ -4136,7 +4136,7 @@ function Home() {
                         {/* RIGHT IMAGE */}
                         <Box
                             component="img"
-                            src="/StoryTeller1.png"
+                            src={`StoryTeller1.png`}
                             alt="Family Story"
                             sx={{
                                 width: { xs: '400px', sm: '500px', md: '600px', lg: '700px' },
@@ -4248,7 +4248,7 @@ function Home() {
                                 >
                                     <Box
                                         component="img"
-                                        src="/appstore.svg"
+                                        src={`appstore.svg`}
                                         alt="Download on App Store"
                                         sx={{
                                             width: { xs: '145px', sm: '155px', md: '168.1px' },
@@ -4260,7 +4260,7 @@ function Home() {
 
                                     <Box
                                         component="img"
-                                        src="/playstore.svg"
+                                        src={`playstore.svg`}
                                         alt="Get it on Google Play"
                                         sx={{
                                             width: { xs: '145px', sm: '155px', md: '168.2px' },
@@ -4335,7 +4335,7 @@ function Home() {
                         >
                             <Box
                                 component="img"
-                                src="/mobile.png"
+                                src={`mobile.png`}
                                 alt="SayAfter app"
                                 sx={{
                                     position: 'absolute',
